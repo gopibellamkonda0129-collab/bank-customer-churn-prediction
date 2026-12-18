@@ -1,0 +1,39 @@
+{
+  "shape": [
+    10000,
+    14
+  ],
+  "target_counts": {
+    "0": 7963,
+    "1": 2037
+  },
+  "test_size": 0.2,
+  "random_state": 42,
+  "best_model": "Random Forest",
+  "results": [
+    {
+      "Model": "Baseline (most frequent)",
+      "Accuracy": 0.7965,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.5
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.714,
+      "Precision": 0.3877551020408163,
+      "Recall": 0.7002457002457002,
+      "F1": 0.4991243432574431,
+      "ROC_AUC": 0.7771824212502177
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.844,
+      "Precision": 0.622107969151671,
+      "Recall": 0.5945945945945946,
+      "F1": 0.6080402010050251,
+      "ROC_AUC": 0.8537250655894724
+    }
+  ]
+}
