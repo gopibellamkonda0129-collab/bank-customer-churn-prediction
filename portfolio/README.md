@@ -7,7 +7,7 @@ This project predicts bank customer churn using the Kaggle "Churn Modelling" dat
 Can customer demographic and account features predict whether a customer will exit the bank (`Exited`)?
 
 ## Dataset
-- `archive (10)/Churn_Modelling.csv` (10,000 rows × 14 columns)
+- `Churn_Modelling.csv` (10,000 rows × 14 columns). Local copy used during execution; raw data not committed to GitHub.
 - Target: `Exited` (1 = churned, 0 = stayed)
 - Key features: CreditScore, Geography, Gender, Age, Tenure, Balance, NumOfProducts, HasCrCard, IsActiveMember, EstimatedSalary
 - Identifiers removed for modelling: RowNumber, CustomerId, Surname
