@@ -1,34 +1,41 @@
 # Bank Customer Churn Prediction
 
-Customer churn prediction on bank data using Logistic Regression and Random Forest with imbalanced-class metrics.
+**Gopi Bellamkonda** · Academic data science portfolio project
 
-## Problem
-Predict which bank customers are likely to churn so retention actions can be prioritized.
+Customer churn classification on bank data using Logistic Regression and Random Forest with imbalance-aware metrics.
+
+## Overview
+
+This project cleans and encodes the bank churn dataset, documents the class imbalance, and compares baseline and tree-based models for prioritizing retention actions.
 
 ## Approach
-Cleaned/encoded the Kaggle churn dataset, handled class imbalance context, trained Baseline/Logistic Regression/Random Forest models, and evaluated with precision/recall/F1/ROC-AUC plus confusion matrices and feature importance.
 
-## Results (from executed run)
-| Model | Accuracy | Precision | Recall | F1 | ROC_AUC |
-| --- | --- | --- | --- | --- | --- |
+- Cleaned and encoded categorical and numerical features.
+- Compared a majority baseline, Logistic Regression, and Random Forest.
+- Evaluated precision, recall, F1, ROC-AUC, confusion matrices, and feature importance.
+
+## Key results
+
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---|---|---|
 | Random Forest | 0.8440 | 0.6221 | 0.5946 | 0.6080 | 0.8537 |
 | Logistic Regression | 0.7140 | 0.3878 | 0.7002 | 0.4991 | 0.7772 |
 | Baseline (most frequent) | 0.7965 | 0.0000 | 0.0000 | 0.0000 | 0.5000 |
 
-> Metrics are from the executed notebook run saved in `portfolio/reports/model_metrics.csv`. See the executed notebook for full outputs.
+Metrics are reproduced from `portfolio/reports/model_metrics.csv`; full outputs are in the executed notebook.
 
-## Repository structure
-- `portfolio/` — reproducible project package
-  - `notebooks/churn_prediction.ipynb` — source notebook
-  - `notebooks/churn_prediction.executed.ipynb` — executed notebook with outputs
-  - `reports/` — metrics, summaries, and figures
-  - `docs/` — methodology, results, limitations, references, data dictionary
-  - `README.md` — detailed portfolio documentation
-  - `CONTRIBUTION_STATEMENT.md` — authorship statement
-- `README.md` — this file
-- `LICENSE` — MIT license
+## Repository layout
 
-## How to run
+- `README.md` — project overview and reproduction steps
+- `.gitignore` — excludes local raw data, notes, and generated files
+- `portfolio/` — complete reproducible project package
+  - `notebooks/` — source and executed notebooks
+  - `docs/` — methodology, results, limitations, and references
+  - `reports/` — metrics, figures, and run summary
+  - `requirements.txt` — pinned analysis dependencies
+
+## Reproduce
+
 ```bash
 pip install -r portfolio/requirements.txt
 cd portfolio/notebooks
@@ -36,11 +43,13 @@ jupyter nbconvert --to notebook --execute churn_prediction.ipynb --output churn_
 ```
 
 ## Data
-Kaggle Bank Customer Churn Modeling dataset (`Churn_Modelling.csv`, 10,000 rows). Local copy used for execution; see portfolio README for source.
 
-## Notes / limitations
-- This is an academic/portfolio project; see `portfolio/docs/limitations.md` for full limitations.
-- Original local working materials were kept locally but are excluded from GitHub to keep the repo clean.
+Kaggle Bank Customer Churn Modeling dataset. The raw CSV is retained locally and is not present in the current committed tree.
+
+## Notes
+
+Accuracy alone is misleading under class imbalance; recall and ROC-AUC should guide interpretation. Original local working materials are preserved outside Git; the committed tree is intentionally limited to documentation and reproducible code.
 
 ## Author
+
 **Gopi Bellamkonda**
